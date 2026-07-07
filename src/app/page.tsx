@@ -92,13 +92,13 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* CTA banner */}
-      <section className="max-w-6xl mx-auto px-5 pb-20">
-        <div className="card-glow rounded-2xl px-8 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+      {/* CTA banner - dark section */}
+      <section className="dark-section py-16 my-4">
+        <div className="max-w-6xl mx-auto px-5 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <span className="text-xs font-semibold text-[color:var(--ice)] tracking-wide">🚀 GET DISCOVERED</span>
             <h2 className="text-2xl md:text-3xl font-bold mt-2">Have an AI tool worth listing?</h2>
-            <p className="text-[color:var(--text-muted)] mt-2 max-w-md">
+            <p className="text-muted-dark mt-2 max-w-md">
               Get in front of people actively searching for tools like yours.
               Free listing available, Featured spots from ₹999.
             </p>
@@ -133,20 +133,22 @@ export default async function Home() {
         </section>
       )}
 
-      {/* Why us */}
-      <section className="max-w-6xl mx-auto px-5 pb-20">
-        <div className="text-center mb-10">
-          <h2 className="text-2xl md:text-3xl font-bold">Why CredibleAI Tools?</h2>
-          <p className="text-[color:var(--text-muted)] mt-2 max-w-lg mx-auto">
-            Your most trusted source for discovering, comparing, and choosing
-            the best AI tools for every need.
-          </p>
-        </div>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <WhyCard icon="🛡️" title="Curated Quality" desc="Every tool is handpicked and reviewed before listing." />
-          <WhyCard icon="🚀" title="Fast Discovery" desc="Find the right tool instantly with search and filters." />
-          <WhyCard icon="🔄" title="Always Updated" desc="New tools added regularly so you never miss what's trending." />
-          <WhyCard icon="⭐" title="Verified Listings" desc="Clear pricing and categories, no guesswork." />
+      {/* Why us - dark section */}
+      <section className="dark-section py-20 mt-4">
+        <div className="max-w-6xl mx-auto px-5">
+          <div className="text-center mb-10">
+            <h2 className="text-2xl md:text-3xl font-bold">Why CredibleAI Tools?</h2>
+            <p className="text-muted-dark mt-2 max-w-lg mx-auto">
+              Your most trusted source for discovering, comparing, and choosing
+              the best AI tools for every need.
+            </p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <WhyCard icon="🛡️" title="Curated Quality" desc="Every tool is handpicked and reviewed before listing." />
+            <WhyCard icon="🚀" title="Fast Discovery" desc="Find the right tool instantly with search and filters." />
+            <WhyCard icon="🔄" title="Always Updated" desc="New tools added regularly so you never miss what's trending." />
+            <WhyCard icon="⭐" title="Verified Listings" desc="Clear pricing and categories, no guesswork." />
+          </div>
         </div>
       </section>
     </div>
@@ -177,10 +179,12 @@ function SectionHeader({ emoji, title, href }: { emoji: string; title: string; h
 
 function WhyCard({ icon, title, desc }: { icon: string; title: string; desc: string }) {
   return (
-    <div className="card p-5 text-center flex flex-col items-center gap-2">
-      <span className="icon-tile w-12 h-12 flex items-center justify-center text-xl">{icon}</span>
+    <div className="dark-card p-5 text-center flex flex-col items-center gap-2">
+      <span className="w-12 h-12 flex items-center justify-center text-xl rounded-xl bg-white/5 border border-white/10">
+        {icon}
+      </span>
       <p className="font-medium text-sm mt-1">{title}</p>
-      <p className="text-xs text-[color:var(--text-muted)] leading-relaxed">{desc}</p>
+      <p className="text-xs text-muted-dark leading-relaxed">{desc}</p>
     </div>
   );
 }

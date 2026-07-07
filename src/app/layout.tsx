@@ -51,7 +51,7 @@ function SiteHeader() {
 
 function SiteFooter() {
   return (
-    <footer className="border-t border-[color:var(--border-soft)] mt-16">
+    <footer className="dark-section mt-16">
       <div className="max-w-6xl mx-auto px-5 py-14 grid grid-cols-2 md:grid-cols-4 gap-10">
         <div className="col-span-2 md:col-span-1">
           <div className="flex items-center gap-2.5">
@@ -60,7 +60,7 @@ function SiteFooter() {
             </span>
             <span className="font-semibold">CredibleAI Tools</span>
           </div>
-          <p className="text-sm text-[color:var(--text-dim)] mt-3 leading-relaxed">
+          <p className="text-sm text-muted-dark mt-3 leading-relaxed">
             Your trusted source for discovering and comparing the best AI
             tools for every need.
           </p>
@@ -89,8 +89,8 @@ function SiteFooter() {
           ]}
         />
       </div>
-      <div className="border-t border-[color:var(--border-soft)]">
-        <div className="max-w-6xl mx-auto px-5 py-5 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-[color:var(--text-dim)]">
+      <div className="dark-border border-t">
+        <div className="max-w-6xl mx-auto px-5 py-5 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-muted-dark">
           <p>© {new Date().getFullYear()} CredibleAI Tools. All rights reserved.</p>
           <p>Powered by CredoRank</p>
         </div>
@@ -109,10 +109,10 @@ function FooterCol({
   return (
     <div>
       <p className="text-sm font-medium mb-3">{title}</p>
-      <ul className="space-y-2 text-sm text-[color:var(--text-dim)]">
+      <ul className="space-y-2 text-sm text-muted-dark">
         {links.map((l) => (
           <li key={l.href}>
-            <Link href={l.href} className="hover:text-[color:var(--text)] transition-colors">
+            <Link href={l.href} className="hover:text-[color:var(--ice)] transition-colors">
               {l.label}
             </Link>
           </li>
