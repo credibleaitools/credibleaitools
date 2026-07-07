@@ -1,70 +1,135 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #0F0A2E;
-  --bg-elevated: #171240;
-  --bg-card: #1B1650;
-  --accent: #6C63FF;
-  --accent-soft: #6C63FF33;
-  --ice: #8FE3D9;
-  --text: #F1EFFB;
-  --text-muted: #A9A3D6;
-  --border: #2E2870;
+  --bg: #0B0720;
+  --bg-elevated: #14103A;
+  --bg-card: #171340;
+  --bg-card-hover: #1D1850;
+  --accent: #7C6FFF;
+  --accent-2: #A78BFA;
+  --accent-glow: #7C6FFF55;
+  --ice: #5EEAD4;
+  --gold: #F2C94C;
+  --text: #F5F3FF;
+  --text-muted: #9791C4;
+  --text-dim: #6E6896;
+  --border: #2A2566;
+  --border-soft: #211D52;
 }
 
 body {
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse 900px 500px at 15% -10%, #4C3BCF33, transparent),
+    radial-gradient(ellipse 700px 500px at 100% 0%, #1FC9A833, transparent),
+    var(--bg);
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
 
+/* Cards */
 .card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  transition: transform 0.15s ease, border-color 0.15s ease;
+  background: linear-gradient(180deg, var(--bg-card), var(--bg-elevated));
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
 }
 
 .card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-4px);
   border-color: var(--accent);
+  box-shadow: 0 12px 32px -8px var(--accent-glow), 0 0 0 1px var(--accent-glow);
 }
 
+.card-glow {
+  background: linear-gradient(160deg, #1D1850, #14103A 60%);
+  border: 1px solid var(--accent);
+  box-shadow: 0 0 0 1px var(--accent-glow), 0 16px 40px -12px var(--accent-glow);
+}
+
+/* Buttons */
 .btn-primary {
-  background: var(--accent);
+  background: linear-gradient(135deg, var(--accent), #6153E0);
   color: #fff;
-  border-radius: 10px;
+  border-radius: 11px;
   font-weight: 600;
-  transition: filter 0.15s ease;
+  box-shadow: 0 6px 20px -6px var(--accent-glow);
+  transition: filter 0.15s ease, transform 0.15s ease;
 }
 
 .btn-primary:hover {
-  filter: brightness(1.1);
+  filter: brightness(1.12);
+  transform: translateY(-1px);
 }
 
 .btn-outline {
   border: 1px solid var(--border);
   color: var(--text);
-  border-radius: 10px;
+  border-radius: 11px;
+  background: var(--bg-elevated);
   transition: border-color 0.15s ease, background 0.15s ease;
 }
 
 .btn-outline:hover {
   border-color: var(--accent);
-  background: var(--accent-soft);
+  background: var(--bg-card-hover);
 }
 
+/* Pills */
 .pill {
   border: 1px solid var(--border);
   border-radius: 999px;
   font-size: 0.8rem;
   color: var(--text-muted);
+  background: var(--bg-elevated);
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.pill:hover {
+  border-color: var(--accent);
+  color: var(--text);
 }
 
 .pill.active {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: linear-gradient(135deg, var(--accent), #6153E0);
+  border-color: transparent;
   color: #fff;
+}
+
+.badge-sponsored {
+  background: linear-gradient(135deg, var(--gold), #E0A82E);
+  color: #241a00;
+  font-weight: 700;
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  border-radius: 999px;
+}
+
+.badge-new {
+  background: var(--ice);
+  color: #04241d;
+  font-weight: 700;
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  border-radius: 999px;
+}
+
+.stat-divider {
+  border-left: 1px solid var(--border);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #fff 20%, var(--accent-2) 60%, var(--ice) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.icon-tile {
+  background: linear-gradient(160deg, var(--bg-elevated), var(--bg-card));
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
 }
 
 a {
@@ -74,4 +139,8 @@ a {
 ::selection {
   background: var(--accent);
   color: #fff;
+}
+
+.hairline {
+  border-color: var(--border-soft);
 }
