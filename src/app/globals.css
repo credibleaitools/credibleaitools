@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #0B0720;
-  --bg-elevated: #14103A;
-  --bg-card: #171340;
-  --bg-card-hover: #1D1850;
-  --accent: #7C6FFF;
-  --accent-2: #A78BFA;
-  --accent-glow: #7C6FFF55;
-  --ice: #5EEAD4;
-  --gold: #F2C94C;
-  --text: #F5F3FF;
-  --text-muted: #9791C4;
-  --text-dim: #6E6896;
-  --border: #2A2566;
-  --border-soft: #211D52;
+  --bg: #FAFAFF;
+  --bg-elevated: #F1F0FB;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F7F6FF;
+  --accent: #6C5CE7;
+  --accent-2: #8B7CF6;
+  --accent-glow: #6C5CE733;
+  --ice: #0EA5A0;
+  --gold: #B8860B;
+  --text: #1A1730;
+  --text-muted: #635E80;
+  --text-dim: #8C87A6;
+  --border: #E4E1F5;
+  --border-soft: #ECEAF9;
 }
 
 body {
   background:
-    radial-gradient(ellipse 900px 500px at 15% -10%, #4C3BCF33, transparent),
-    radial-gradient(ellipse 700px 500px at 100% 0%, #1FC9A833, transparent),
+    radial-gradient(ellipse 900px 500px at 15% -10%, #6C5CE71A, transparent),
+    radial-gradient(ellipse 700px 500px at 100% 0%, #0EA5A01A, transparent),
     var(--bg);
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", system-ui, sans-serif;
@@ -29,9 +29,10 @@ body {
 
 /* Cards */
 .card {
-  background: linear-gradient(180deg, var(--bg-card), var(--bg-elevated));
+  background: var(--bg-card);
   border: 1px solid var(--border-soft);
   border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(26, 23, 48, 0.04);
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
   position: relative;
 }
@@ -39,27 +40,27 @@ body {
 .card:hover {
   transform: translateY(-4px);
   border-color: var(--accent);
-  box-shadow: 0 12px 32px -8px var(--accent-glow), 0 0 0 1px var(--accent-glow);
+  box-shadow: 0 16px 32px -12px var(--accent-glow), 0 0 0 1px var(--accent-glow);
 }
 
 .card-glow {
-  background: linear-gradient(160deg, #1D1850, #14103A 60%);
+  background: linear-gradient(160deg, #F1EEFF, #FFFFFF 70%);
   border: 1px solid var(--accent);
-  box-shadow: 0 0 0 1px var(--accent-glow), 0 16px 40px -12px var(--accent-glow);
+  box-shadow: 0 0 0 1px var(--accent-glow), 0 16px 40px -14px var(--accent-glow);
 }
 
 /* Buttons */
 .btn-primary {
-  background: linear-gradient(135deg, var(--accent), #6153E0);
+  background: linear-gradient(135deg, var(--accent), #5847D1);
   color: #fff;
   border-radius: 11px;
   font-weight: 600;
-  box-shadow: 0 6px 20px -6px var(--accent-glow);
+  box-shadow: 0 6px 18px -6px var(--accent-glow);
   transition: filter 0.15s ease, transform 0.15s ease;
 }
 
 .btn-primary:hover {
-  filter: brightness(1.12);
+  filter: brightness(1.08);
   transform: translateY(-1px);
 }
 
@@ -67,7 +68,7 @@ body {
   border: 1px solid var(--border);
   color: var(--text);
   border-radius: 11px;
-  background: var(--bg-elevated);
+  background: var(--bg-card);
   transition: border-color 0.15s ease, background 0.15s ease;
 }
 
@@ -82,7 +83,7 @@ body {
   border-radius: 999px;
   font-size: 0.8rem;
   color: var(--text-muted);
-  background: var(--bg-elevated);
+  background: var(--bg-card);
   transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
 }
 
@@ -92,13 +93,13 @@ body {
 }
 
 .pill.active {
-  background: linear-gradient(135deg, var(--accent), #6153E0);
+  background: linear-gradient(135deg, var(--accent), #5847D1);
   border-color: transparent;
   color: #fff;
 }
 
 .badge-sponsored {
-  background: linear-gradient(135deg, var(--gold), #E0A82E);
+  background: linear-gradient(135deg, #F5C451, #E0A82E);
   color: #241a00;
   font-weight: 700;
   font-size: 0.65rem;
@@ -108,7 +109,7 @@ body {
 
 .badge-new {
   background: var(--ice);
-  color: #04241d;
+  color: #fff;
   font-weight: 700;
   font-size: 0.65rem;
   letter-spacing: 0.04em;
@@ -120,14 +121,14 @@ body {
 }
 
 .gradient-text {
-  background: linear-gradient(90deg, #fff 20%, var(--accent-2) 60%, var(--ice) 100%);
+  background: linear-gradient(90deg, var(--text) 10%, var(--accent) 55%, var(--ice) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .icon-tile {
-  background: linear-gradient(160deg, var(--bg-elevated), var(--bg-card));
+  background: var(--bg-elevated);
   border: 1px solid var(--border-soft);
   border-radius: 12px;
 }

@@ -35,11 +35,11 @@ function SiteHeader() {
           <span className="font-semibold tracking-tight">CredibleAI Tools</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm text-[color:var(--text-muted)]">
-          <Link href="/tools" className="hover:text-white transition-colors">All Tools</Link>
-          <Link href="/pricing" className="hover:text-white transition-colors">Pricing</Link>
-          <Link href="/blog" className="hover:text-white transition-colors">Blog</Link>
-          <Link href="/about" className="hover:text-white transition-colors">About</Link>
-          <Link href="/contact" className="hover:text-white transition-colors">Contact</Link>
+          <Link href="/tools" className="hover:text-[color:var(--accent)] transition-colors">All Tools</Link>
+          <Link href="/pricing" className="hover:text-[color:var(--accent)] transition-colors">Pricing</Link>
+          <Link href="/blog" className="hover:text-[color:var(--accent)] transition-colors">Blog</Link>
+          <Link href="/about" className="hover:text-[color:var(--accent)] transition-colors">About</Link>
+          <Link href="/contact" className="hover:text-[color:var(--accent)] transition-colors">Contact</Link>
         </nav>
         <Link href="/submit" className="btn-primary text-sm px-4 py-2.5 shrink-0">
           Submit a Tool
