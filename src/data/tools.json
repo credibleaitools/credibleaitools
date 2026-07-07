@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1",
+    "name": "ChatGPT",
+    "slug": "chatgpt",
+    "tagline": "Conversational AI for writing, coding, and research",
+    "description": "ChatGPT by OpenAI is a general-purpose AI assistant used for writing, brainstorming, coding help, and answering questions in natural language.",
+    "category": "Chatbots",
+    "pricing": "Freemium",
+    "website": "https://chat.openai.com",
+    "featured": true,
+    "plan": "featured",
+    "upvotes": 128
+  },
+  {
+    "id": "2",
+    "name": "Perplexity",
+    "slug": "perplexity",
+    "tagline": "AI answer engine with cited sources",
+    "description": "Perplexity combines search and AI to give direct answers with citations, useful for research and fact-checking.",
+    "category": "Search & Research",
+    "pricing": "Freemium",
+    "website": "https://perplexity.ai",
+    "featured": true,
+    "plan": "featured",
+    "upvotes": 94
+  },
+  {
+    "id": "3",
+    "name": "Midjourney",
+    "slug": "midjourney",
+    "tagline": "AI image generation from text prompts",
+    "description": "Midjourney creates high-quality images from text descriptions, popular for concept art, marketing visuals, and design exploration.",
+    "category": "Image Generation",
+    "pricing": "Paid",
+    "website": "https://midjourney.com",
+    "featured": false,
+    "plan": "standard",
+    "upvotes": 76
+  },
+  {
+    "id": "4",
+    "name": "Notion AI",
+    "slug": "notion-ai",
+    "tagline": "AI writing and organization inside Notion",
+    "description": "Notion AI helps draft, summarize, and organize notes and documents directly inside the Notion workspace.",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "website": "https://notion.so",
+    "featured": false,
+    "plan": "free",
+    "upvotes": 41
+  }
+]
