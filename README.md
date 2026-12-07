@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 CredibleAI Tools
+# 🚀 Credible AI Tools
 
 ### Discover, compare and choose the right AI tool
 
