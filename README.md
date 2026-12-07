@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# 🚀 CredibleAI Tools
 
-First, run the development server:
+### Discover, compare and choose the right AI tool
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+[![Website](https://img.shields.io/badge/Website-credibleaitools.com-2563eb?style=for-the-badge)](https://credibleaitools.com)
+[![Submit a Tool](https://img.shields.io/badge/Submit-Your_AI_Tool-16a34a?style=for-the-badge)](https://credibleaitools.com/submit-tool/)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-0A66C2)](https://linkedin.com/company/credible-ai-tools/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?logo=instagram&logoColor=white)](https://instagram.com/credibleaitools/)
+[![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?logo=facebook&logoColor=white)](https://facebook.com/credibleaitools/)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+</div>
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 👋 About
+CredibleAI Tools is an AI tools directory organised around what you want to get done.
 
-To learn more about Next.js, take a look at the following resources:
+## 🧭 Explore 14 categories
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Create | Work | Build & Learn |
+|---|---|---|
+| 🎨 Image Generation & Editing | ⚡ Productivity & Automation | 💻 Coding & Developer Tools |
+| 🎬 Video Generation & Editing | 📈 Marketing & Sales | 🔬 Research & Education |
+| ✍️ Writing & Content | 💼 Business & Finance | 🤖 Chatbots & Virtual Assistants |
+| 🖌️ Design & Creative | 🔐 Security & Detection | 🩺 Health & Wellness |
+| 🎵 Audio & Voice | | 🎮 Entertainment & Gaming |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## ✅ How we list tools
+1. We check that the tool's website is live and matches the description.
+2. We read its official pages and documentation. Most listings are not hands-on tested.
+3. We decline duplicates, unverifiable tools, and tools built to deceive or cause harm.
 
-## Deploy on Vercel
+## 📬 Built an AI tool?
+**[Submit it to the directory](https://credibleaitools.com/submit-tool/)**. Free and paid options are available.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Questions? [Contact us](https://credibleaitools.com/contact/).
