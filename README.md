@@ -16,7 +16,7 @@
 ---
 
 ## 👋 About
-CredibleAI Tools is an AI tools directory organised around what you want to get done.
+Credible AI Tools is an AI tools directory organised around what you want to get done.
 
 ## 🧭 Explore 14 categories
 
